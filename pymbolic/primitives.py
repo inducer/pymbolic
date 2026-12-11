@@ -341,7 +341,7 @@ def disable_subscript_by_getitem():
 
 
 # https://stackoverflow.com/a/13624858
-class _classproperty(property):  # ruff:ignore[invalid-class-name]
+class _classproperty(property):  # ruff:ignore[non-camel-case-class-name]
     def __get__(self, owner_self: Any, owner_cls: type | None = None) -> Any:
         assert self.fget is not None
         return self.fget(owner_cls)
@@ -418,7 +418,7 @@ class ExpressionNode:
         raise NotImplementedError
 
     @_classproperty
-    def __match_args__(cls):  # ruff:ignore[invalid-first-argument-name-for-method]
+    def __match_args__(cls):  # ruff:ignore[instance-method-receiver-not-named-self]
         return cls.init_arg_names
 
     @property
@@ -1205,7 +1205,7 @@ class CallWithKwargs(AlgebraicLeaf):
     def __post_init__(self):
         try:
             hash(self.kw_parameters)
-        except Exception:  # ruff:ignore[blind-except]
+        except Exception:  # ruff:ignore[catch-exception-or-base-exception]
             warn("CallWithKwargs created with non-hashable kw_parameters. "
                  "This is deprecated and will stop working in 2025. "
                  "If you need an immutable mapping, "
@@ -1525,7 +1525,7 @@ class If(ExpressionNode):
 
 # {{{ misc stuff
 
-class cse_scope:  # ruff:ignore[invalid-class-name]
+class cse_scope:  # ruff:ignore[non-camel-case-class-name]
     """Determines the lifetime for the saved value of a :class:`CommonSubexpression`.
 
     .. attribute:: EVALUATION

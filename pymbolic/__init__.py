@@ -45,7 +45,7 @@ from .mapper.evaluator import evaluate, evaluate_kw
 from .mapper.flattener import flatten
 from .mapper.substitutor import substitute
 from .parser import parse
-from .primitives import (  # ruff:ignore[camelcase-imported-as-lowercase]
+from .primitives import (  # ruff:ignore[camel-case-imported-as-lowercase]
     ExpressionNode,
     Variable,
     Variable as var,
