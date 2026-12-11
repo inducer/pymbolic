@@ -1032,7 +1032,7 @@ class MultiVector(Generic[CoeffT]):
         return self.norm_squared()**0.5
 
     @property
-    def I(self):  # ruff:ignore[ambiguous-function-name, invalid-function-name]
+    def I(self):  # ruff:ignore[ambiguous-function-name, non-lowercase-function-name]
         """Return the pseudoscalar associated with this object's :class:`Space`.
         """
         return MultiVector({2**self.space.dimensions-1: 1}, self.space)

@@ -423,7 +423,7 @@ def test_geometric_algebra(dims):
     import numpy as np
 
     from pymbolic.geometric_algebra import (
-        MultiVector as MV,  # ruff:ignore[camelcase-imported-as-acronym]
+        MultiVector as MV,  # ruff:ignore[camel-case-imported-as-acronym]
     )
 
     rng = np.random.default_rng(seed=dims)
