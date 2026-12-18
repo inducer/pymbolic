@@ -64,7 +64,7 @@ def _get_def_from_ast_container(
 
 @lru_cache
 def _get_ast_for_file(filename: str) -> ast.Module:
-    with open(filename) as inf:
+    with open(filename, encoding="utf-8") as inf:
         return ast.parse(inf.read(), filename)
 
 

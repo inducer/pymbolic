@@ -138,5 +138,5 @@ if __name__ == "__main__":
         with prof:
             for _ in range(10_000):
                 main()
-        with open("ss.json", "w") as outf:
+        with open("ss.json", "w", encoding="utf-8") as outf:
             outf.write(prof.output(SpeedscopeRenderer(show_all=True)))

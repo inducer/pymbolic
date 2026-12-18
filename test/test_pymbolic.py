@@ -759,7 +759,7 @@ def test_latex_mapper():
     try:
         tex_file_path = os.path.join(latex_dir, "input.tex")
 
-        with open(tex_file_path, "w") as tex_file:
+        with open(tex_file_path, "w", encoding="utf-8") as tex_file:
             contents = LATEX_TEMPLATE % "\n".join(equations)
             tex_file.write(contents)
 
