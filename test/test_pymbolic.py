@@ -362,7 +362,7 @@ def test_parser():
     "a/b*2",
     "a%b*2",
     ])
-def test_parser_multiplicative_precedence(expr_str):
+def test_parser_multiplicative_precedence(expr_str: str):
     assert_parsed_same_as_python(expr_str)
 
 # }}}
