@@ -413,7 +413,7 @@ class Parser:
             did_something = True
         elif next_tag is _times and min_precedence < _PREC_TIMES:
             pstate.advance()
-            right_exp = self.parse_arith_expression(pstate, _PREC_PLUS)
+            right_exp = self.parse_arith_expression(pstate, _PREC_TIMES)
             assert prim.is_arithmetic_expression(left_exp)
 
             left_exp = prim.Product((left_exp, right_exp))

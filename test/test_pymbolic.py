@@ -352,6 +352,19 @@ def test_parser():
 
     assert eval(str(parse("1729 if True or False else 42"))) == 1729
 
+
+@pytest.mark.parametrize("expr_str", [
+    "a*b//2",
+    "a*b/2",
+    "a*b%2",
+    "a*b*c",
+    "a//b*2",
+    "a/b*2",
+    "a%b*2",
+    ])
+def test_parser_multiplicative_precedence(expr_str):
+    assert_parsed_same_as_python(expr_str)
+
 # }}}
 
 
