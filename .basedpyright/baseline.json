@@ -1648,6 +1648,30 @@
             {
                 "code": "reportAny",
                 "range": {
+                    "startColumn": 29,
+                    "endColumn": 35,
+                    "lineCount": 1
+                }
+            },
+            {
+                "code": "reportAny",
+                "range": {
+                    "startColumn": 33,
+                    "endColumn": 39,
+                    "lineCount": 1
+                }
+            },
+            {
+                "code": "reportAny",
+                "range": {
+                    "startColumn": 31,
+                    "endColumn": 40,
+                    "lineCount": 1
+                }
+            },
+            {
+                "code": "reportAny",
+                "range": {
                     "startColumn": 15,
                     "endColumn": 31,
                     "lineCount": 1
@@ -1682,6 +1706,14 @@
                 "range": {
                     "startColumn": 23,
                     "endColumn": 28,
+                    "lineCount": 1
+                }
+            },
+            {
+                "code": "reportAny",
+                "range": {
+                    "startColumn": 37,
+                    "endColumn": 59,
                     "lineCount": 1
                 }
             },
@@ -1820,15 +1852,15 @@
                 }
             },
             {
-                "code": "reportUnknownMemberType",
+                "code": "reportInvalidCast",
                 "range": {
                     "startColumn": 15,
-                    "endColumn": 83,
+                    "endColumn": 55,
                     "lineCount": 1
                 }
             },
             {
-                "code": "reportUnknownVariableType",
+                "code": "reportReturnType",
                 "range": {
                     "startColumn": 15,
                     "endColumn": 85,
@@ -1836,23 +1868,7 @@
                 }
             },
             {
-                "code": "reportOperatorIssue",
-                "range": {
-                    "startColumn": 16,
-                    "endColumn": 73,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportAny",
-                "range": {
-                    "startColumn": 15,
-                    "endColumn": 78,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportAny",
+                "code": "reportReturnType",
                 "range": {
                     "startColumn": 15,
                     "endColumn": 80,
@@ -5135,14 +5151,6 @@
             }
         ],
         "./pymbolic/interop/maxima.py": [
-            {
-                "code": "reportUnknownVariableType",
-                "range": {
-                    "startColumn": 20,
-                    "endColumn": 28,
-                    "lineCount": 1
-                }
-            },
             {
                 "code": "reportArgumentType",
                 "range": {
@@ -9084,6 +9092,22 @@
                     "endColumn": 43,
                     "lineCount": 1
                 }
+            },
+            {
+                "code": "reportReturnType",
+                "range": {
+                    "startColumn": 11,
+                    "endColumn": 29,
+                    "lineCount": 1
+                }
+            },
+            {
+                "code": "reportReturnType",
+                "range": {
+                    "startColumn": 11,
+                    "endColumn": 29,
+                    "lineCount": 1
+                }
             }
         ],
         "./pymbolic/rational.py": [
@@ -12542,30 +12566,6 @@
                 "range": {
                     "startColumn": 44,
                     "endColumn": 48,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportAny",
-                "range": {
-                    "startColumn": 12,
-                    "endColumn": 18,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportAny",
-                "range": {
-                    "startColumn": 20,
-                    "endColumn": 26,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportAny",
-                "range": {
-                    "startColumn": 12,
-                    "endColumn": 13,
                     "lineCount": 1
                 }
             },
